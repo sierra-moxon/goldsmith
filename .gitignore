@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# MkDocs build output
+site/
+
+# Goldsmith output
+output/
+
+# Environment files
+.env
+goldsmith.env
+
+# Service account keys (never commit real keys)
+setup/service-account.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

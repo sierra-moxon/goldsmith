@@ -1,0 +1,42 @@
+site_name: Goldsmith
+site_description: GO-Linked-Data-Smithery — Claude Code skills for GO curators
+docs_dir: src/docs
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Skills:
+    - go-try: skills/go-try.md
+    - go-validate: skills/go-validate.md
+    - go-check: skills/go-check.md
+    - go-pr: skills/go-pr.md
+  - Philosophy: philosophy.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - tables
